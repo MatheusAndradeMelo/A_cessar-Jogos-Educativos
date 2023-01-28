@@ -143,40 +143,6 @@ button img {
   transition: all 0.5s;
 }
 
-@media (max-width: 640px) {
-
-  header h1 {
-    font-size: 50px !important;
-  }
-
-  .btn_buy button{
-    align-items: center;
-    justify-content: center;
-    background: var( --color_three );
-    border: none;
-    cursor: pointer;
-    padding: 30px 30px; 
-    font-size: 18px;
-    font-weight: 600;
-    box-shadow: rgb(0 0 0 / 44%) 0px 3px 8px;
-    color: var( --color_text_two );
-    border-radius: 15px;
-    align-items: center;
-    transition: all 0.5s;
-}
-
-  button img {
-    width: 25px;
-    margin-left: 7px;
-    margin-bottom: 5px;
-  }
-
-  button span {
-    max-width: max-content;
-    font-size: 18px;
-  }
-}
-
 
 /* scrollbar */
 
