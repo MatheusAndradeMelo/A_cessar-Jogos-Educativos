@@ -1,27 +1,31 @@
-# AcessarJogosEducativos
+# A_Cessar Jogos Educativos 
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 14.2.1.
+Link design : https://www.canva.com/design/DAEXekKOSXs/uLxOeRtKkYF59oU5QazYFg/view?website#2:jogos-educativos&mcr=ABY12799008
 
-## Development server
+Link deploy servidor: https://a-cessar-jogos-educativos.vercel.app
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+Commits msg-linter : 
 
-## Code scaffolding
+feat: 'Uma nova característica'
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+fix: 'consertar um bug'
 
-## Build
+docs: "Somente alterações na documentação"
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+style: "Alterações que não afetam a execução do código (espaço em branco, formatação, ponto-e-vírgula ausente, etc.)"
 
-## Running unit tests
+refactor: 'Uma mudança de código que não afeta a operação existente (não corrige um bug ou adiciona uma função.)', refator: 'Uma mudança de código que não afeta a operação existente (não corrige um bug ou adiciona uma função.)'
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+test: 'Adicionar testes ausentes ou corrigir testes existentes'
 
-## Running end-to-end tests
+chore: "Mudanças no processo de construção ou em ferramentas auxiliares e bibliotecas, como a geração de documentação, sem afetar o código de produção
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+perf: 'Uma mudança de código que melhora o desempenho'
 
-## Further help
+ci: 'Alterações em seus arquivos de configuração e scripts CI'
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+build: 'Mudanças que afetam o sistema de construção ou dependências externas (exemplos de escopo: gulp, brócolis, npm)'
+
+temp: 'Mudança temporária que não será incluída em seu MUDANÇA.
+
+**Exemplo : git commit -m "feat: mensagem do commit"**

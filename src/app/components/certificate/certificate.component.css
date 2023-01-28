@@ -1,0 +1,126 @@
+.skew{
+    width: 100%;
+	margin-top:100px;
+	background: var( --color_text_three );;
+	display:inline-block;
+    -ms-transform: skewY(-3deg);
+	-webkit-transform: skewY(-3deg);
+	transform: skewY(-3deg);
+    padding: 80px 0;
+
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
+
+.skew>.content {
+    padding: 50px 100px;
+	font: 30px/1 sans-serif;
+	-ms-transform: skewY(3deg);
+	-webkit-transform: skewY(3deg);
+	transform: skewY(3deg);
+    color: var( --color_text_three );
+}
+
+.content {
+    width: 100%;
+    padding: 5% 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+}
+
+.text-certificated {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    animation: flipTitle var( --time_animation );
+    gap: 0 10%;
+}
+
+.texts {
+    max-width: 500px;
+    text-align: center;
+    background: var( --color_two );
+    box-shadow: rgb(0 0 0 / 44%) 0px 3px 8px;
+    border-radius: 8px;
+    color: #fff;
+    padding: 10px 25px;
+    margin-bottom: 50px;
+}
+
+.title {
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.title span {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.text {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.arrow-gif {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-left: 240px !important;
+    transform: rotate(-65deg);
+}
+
+.arrow-gif img {
+    width: 120px;
+}
+
+.certificates{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.text-content {
+    align-items: center;
+    flex-direction: column;
+}
+
+.certificate-one {
+    display: flex;
+    transform: rotate(10deg);
+}
+
+.certificate-one img{
+    width: 220px;
+}
+
+.certificate-two {
+    display: flex;
+    margin-top: -50px;
+    transform: rotate(-10deg);
+}
+
+.certificate-two img{
+    width: 220px;
+}
+
+@media screen and (max-width: 850px) {
+    .text-content {
+        display: flex;
+        width: 100%;
+    }
+
+    .texts {
+        width: 300px;
+    }
+
+    .arrow-gif img {
+        width: 90px !important;
+        margin-top: -30px !important;
+        margin-right: 80px;
+        transform: rotate(20deg);
+    }
+}

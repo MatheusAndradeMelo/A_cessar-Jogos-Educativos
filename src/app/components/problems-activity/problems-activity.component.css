@@ -1,0 +1,122 @@
+.skew{
+    width: 100%;
+	margin-top:100px;
+	background: var( --color_text_three );;
+	display:inline-block;
+    -ms-transform: skewY(-3deg);
+	-webkit-transform: skewY(-3deg);
+	transform: skewY(-3deg);
+    padding: 80px 0;
+}
+
+.skew>.content {
+	padding: 50px 100px;
+	font: 30px/1 sans-serif;
+	-ms-transform: skewY(3deg);
+	-webkit-transform: skewY(3deg);
+	transform: skewY(3deg);
+    color: var( --color_text_three );
+}
+
+.content {
+    width: 100%;
+    padding: 10% 0;
+}
+
+.content section{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 50px 0;
+}
+
+.card_text_border{
+    width: max-content;
+    flex: none;
+    background: var( --color_two );
+    color: var( --color_text_three );
+    padding: 25px 5%;
+    border-radius: 8px;
+    box-shadow: rgb(0 0 0 / 44%) 0px 3px 8px;
+    animation: flipTitle var( --time_animation );
+    margin: 0 auto;
+    font-size: 20px;
+    text-align: center;
+}
+
+.text_principal {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.card_row {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 35px;
+}
+
+.rotate_right{
+    transition: all .2s;
+    transform: rotate(-2deg);
+}
+.rotate_right:hover{
+    transition: all .2s;
+    transform: rotate(2deg) scale(1.1);
+}
+
+.rotate_left{
+    transition: all .2s;
+    transform: rotate(2deg);
+}
+.rotate_left:hover{
+    transition: all .2s;
+    transform: rotate(-2deg) scale(1.1);
+}
+
+.title_help {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    color:  var( --color_text_two );
+    margin-top: 80px;
+    font-size: 30px;
+    font-weight: bold;
+    animation: flipTitle var( --time_animation );
+}
+
+@media screen and (max-width: 750px) {
+    .skew>.content {
+        width: 100%;
+        padding: 0;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .content section {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;;
+    }
+
+    .text_principal {
+        width: 300px;
+    }
+
+    .card_row, .card_text_border {
+        width: 300px;
+    }
+
+    .title_help {
+        display: flex;
+        font-size: 30px;
+        margin-left: 40px;
+    }
+}

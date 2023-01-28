@@ -1,0 +1,41 @@
+<section>
+  <mdb-navbar SideClass="navbar navbar-expand-lg navbar-dark cyan" [containerInside]="false">
+    <mdb-navbar-brand>
+      <a class="navbar-brand FontSofia" style="cursor: pointer;" (click)="scroll('header_top')">A_cessar</a>
+    </mdb-navbar-brand>
+  
+    <links>
+      <ul class="navbar-nav ml-auto">
+      
+        <li class="nav-item">
+          <a class="nav-link" (click)="scroll('presentation')"> Apresentação</a>
+        </li>
+  
+        <li class="nav-item">
+          <a class="nav-link" (click)="scroll('apostille')" > Apostilas</a>
+        </li>
+  
+        <li class="nav-item">
+          <a class="nav-link" (click)="scroll('suport')"> Contato</a>
+        </li>
+  
+      </ul>
+    </links>
+    
+  </mdb-navbar>
+
+</section>
+
+<main>
+  <app-header  id="header_top" #header_top></app-header>
+  <app-video-content id="presentation" #presentation></app-video-content>
+  <app-mini-banner id="games" #games></app-mini-banner>
+  <app-problems-activity></app-problems-activity>
+  <app-solutions></app-solutions>
+  <app-apostille id="apostille" #apostille></app-apostille>
+  <app-warranty></app-warranty>
+  <app-certificate></app-certificate>
+  <app-surprises></app-surprises>
+  <app-suport id="suport" #suport></app-suport>
+  <app-footer></app-footer>
+</main>
