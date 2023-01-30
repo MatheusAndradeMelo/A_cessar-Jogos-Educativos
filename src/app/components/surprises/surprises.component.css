@@ -60,7 +60,7 @@
     width: 100%;
     max-width: 1100px;
     display: flex;
-    color: var( --color_one ) !important;;
+    color: #fff;
     justify-content: center;
     align-items: center;
     text-align: center;

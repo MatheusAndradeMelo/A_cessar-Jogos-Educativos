@@ -65,6 +65,10 @@
   .card_video iframe{
     border-radius: 15px;
   }
+
+  header h1 {
+    font-size: 50px !important;
+  }
 }
 
 .smart_phone{
