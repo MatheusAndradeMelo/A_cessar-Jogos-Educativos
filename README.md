@@ -2,7 +2,7 @@
 
 Link design : https://www.canva.com/design/DAEXekKOSXs/uLxOeRtKkYF59oU5QazYFg/view?website#2:jogos-educativos&mcr=ABY12799008
 
-Link deploy servidor: acessarjogoseducativos.com.br
+Link deploy servidor: https://a-cessar-jogos-educativos.vercel.app
 
 Commits msg-linter : 
 

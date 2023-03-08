@@ -12,4 +12,5 @@ export class SuportComponent implements OnInit {
   ngOnInit(): void {
   }
 
+
 }

@@ -124,11 +124,55 @@ button img {
 .btn_buy button{
     align-items: center;
     justify-content: center;
-    background: var( --color_three );
+    background: #ffdf00;
     border: none;
     cursor: pointer;
     padding: 30px 90px; 
     font-size: 40px;
+    font-weight: 600;
+    color: var( --color_text_two );
+    border-radius: 15px;
+    align-items: center;
+    animation: flash 1s infinite;
+}
+
+.btn_buy button:hover {
+  transform: scale(1.1);
+  transition: all 0.5s;
+}
+
+@keyframes flash {
+  0% {
+    opacity: 1;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+    filter: brightness(100%);
+  }
+  50% {
+    opacity: 0.5;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+    filter: brightness(200%);
+  }
+  100% {
+    opacity: 1;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+    filter: brightness(100%);
+  }
+}
+
+@media (max-width: 640px) {
+
+  header h1 {
+    font-size: 50px !important;
+  }
+
+  .btn_buy button{
+    align-items: center;
+    justify-content: center;
+    background: var( --color_three );
+    border: none;
+    cursor: pointer;
+    padding: 30px 30px; 
+    font-size: 18px;
     font-weight: 600;
     box-shadow: rgb(0 0 0 / 44%) 0px 3px 8px;
     color: var( --color_text_two );
@@ -137,10 +181,16 @@ button img {
     transition: all 0.5s;
 }
 
-.btn_buy button:hover {
-  box-shadow: 0 0 1em rgba(0, 0, 0, 0.438);
-  transform: scale(1.1);
-  transition: all 0.5s;
+  button img {
+    width: 25px;
+    margin-left: 7px;
+    margin-bottom: 5px;
+  }
+
+  button span {
+    max-width: max-content;
+    font-size: 18px;
+  }
 }
 
 

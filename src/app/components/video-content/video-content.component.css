@@ -8,7 +8,7 @@
 }
 
 .skew>.video-content {
-  padding: 20px 100px 50px;
+  padding: 0px 100px 30px;
 	font: 30px/1 sans-serif;
 	-ms-transform: skewY(3deg);
 	-webkit-transform: skewY(3deg);
@@ -65,10 +65,6 @@
   .card_video iframe{
     border-radius: 15px;
   }
-
-  header h1 {
-    font-size: 50px !important;
-  }
 }
 
 .smart_phone{
@@ -80,14 +76,12 @@
 }
 
 .text_line{
-  font-size: 18px;
+  font-size: 20px;
   max-width: 90%;
-  margin-bottom: 8px;
   text-align: center;
-  /* color: rgb(239, 230, 5); */
+  line-height: 1.6;
   color: var( --color_two );
   font-weight: bold;
-  /* font-family: "YAEK9t6iSGk 0", _fb_, auto !important; */
   animation: flipTitle var( --time_animation );
 }
 
