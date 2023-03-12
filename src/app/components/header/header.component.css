@@ -147,6 +147,13 @@
     font-size: 30px;
   }
 
+  .header .image {
+    width: 300px;
+    object-fit: cover;
+    margin-bottom: 50px;
+    margin-left: 90px !important;
+  }
+
   .text-one {
     font-size: 15px;
     display: flex;
