@@ -17,7 +17,7 @@ import { WarrantyComponent } from './components/warranty/warranty.component';
 import { CertificateComponent } from './components/certificate/certificate.component';
 import { SurprisesComponent } from './components/surprises/surprises.component';
 import { SuportComponent } from './components/suport/suport.component';
-
+import { DiscountComponent } from './components/discount/discount.component';
 
 @NgModule({
   declarations: [
@@ -34,6 +34,7 @@ import { SuportComponent } from './components/suport/suport.component';
     CertificateComponent,
     SurprisesComponent,
     SuportComponent,
+    DiscountComponent
   ],
   imports: [
     BrowserModule,

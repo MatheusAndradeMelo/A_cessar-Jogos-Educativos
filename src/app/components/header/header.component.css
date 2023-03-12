@@ -2,7 +2,7 @@
   position: relative;
   width: 100%;
   height: 100%;
-  min-height: 130vh;
+  max-height: 260vh;
   background: var( --color_two );
   display: flex;
   padding: 12% 0 ;
@@ -17,6 +17,13 @@
   align-items: center;
   justify-content: center;
   flex-wrap: wrap;
+}
+
+.header .image {
+  width: 500px;
+  object-fit: cover;
+  margin-bottom: 60px;
+  margin-left: 90px !important;
 }
 
 .title {
@@ -70,6 +77,13 @@
     justify-content: center;
     align-items: center;
     font-size: 30px;
+  }
+
+  .header .image {
+    width: 500px;
+    object-fit: cover;
+    margin-bottom: 60px;
+    margin-left: 90px !important;
   }
 
   .text-one {
@@ -203,6 +217,7 @@
 
 .btn_buy {
   background: var(--color_two);
+  margin-bottom: 50px;
 }
 
 

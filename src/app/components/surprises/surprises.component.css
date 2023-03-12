@@ -34,7 +34,11 @@
 
 .text-one {
     width: 100%;
-    max-width: 500px;
+    max-width: 560px;
+    height: 350px;
+    max-height: 350px;
+    font-size: 25px;
+    font-weight: bold;
     margin-top: 50px;
     display: flex;
     flex-direction: column;
