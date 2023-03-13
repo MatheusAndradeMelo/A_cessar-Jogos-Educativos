@@ -17,27 +17,6 @@ main {
     margin-left: 90px !important;
 }
 
- .back_to_home {
-    display: flex;
-    justify-content: flex-start;
-    padding: 40px;
-    cursor: pointer;
-    flex-direction: row;
-    gap: 20px;
-    align-items: center;
-}
-
-.back_to_home .arrow_img {
-    width: 35px;
-    height: 35px;
-    margin-bottom: 10px;
-} 
-
-.back_to_home p {
-    font-size: 25px;
-    font-weight: 500;
-}
-
 .header {
     display: flex;
     flex-direction: column;
@@ -189,7 +168,7 @@ img.img-fluid {
         justify-content: center;
         align-items: center;
         flex-wrap: wrap;
-        gap: 0px;
+        gap: 60px;
         margin-bottom: 20px;
     }
 
