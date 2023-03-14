@@ -1,6 +1,7 @@
 import { NgModule } from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
 import { MDBBootstrapModule } from 'angular-bootstrap-md';
+import {MatSnackBarModule} from '@angular/material/snack-bar';
 
 // SCREENs
 import { AppComponent } from './app.component';
@@ -18,6 +19,7 @@ import { CertificateComponent } from './components/certificate/certificate.compo
 import { SurprisesComponent } from './components/surprises/surprises.component';
 import { SuportComponent } from './components/suport/suport.component';
 import { DiscountComponent } from './components/discount/discount.component';
+import { CountDownComponent } from './components/countdown/countdown.component';
 
 @NgModule({
   declarations: [
@@ -34,7 +36,8 @@ import { DiscountComponent } from './components/discount/discount.component';
     CertificateComponent,
     SurprisesComponent,
     SuportComponent,
-    DiscountComponent
+    DiscountComponent,
+    CountDownComponent,
   ],
   imports: [
     BrowserModule,

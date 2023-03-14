@@ -4,7 +4,7 @@ main {
 }
 
 #discount-content {
-    height: 130vh;
+    height: 160vh;
     display: flex;
     align-items: center;
     flex-direction: column;

@@ -2,6 +2,8 @@
 
     <section id="discount-content">
 
+      <app-countdown></app-countdown>
+
         <img class="image" src="../../../assets/images/Artboard 1 (2).png" alt="">
 
         <div class="header">
@@ -23,12 +25,12 @@
     <section id="images">
         <div class="cards">
             <div class="card">
-                <img src="../../../assets/images/20151104_084803.jpg" class="img-fluid"/>
+                <img (click)="scroll('text_final')" src="../../../assets/images/20151104_084803.jpg" class="img-fluid"/>
               </div>
     
               <div class="card">
                 <div class="bg-image hover-overlay" mdbRipple rippleColor="light">
-                  <img class="img-2" src="../../../assets/images/EDUCAÇÃO.jpg" class="img-fluid"/>
+                  <img (click)="scroll('text_final')" class="img-2" src="../../../assets/images/EDUCAÇÃO.jpg" class="img-fluid"/>
                   <a href="#!">
                     <div class="mask" style="background-color: rgba(251, 251, 251, 0.15);"></div>
                   </a>
@@ -39,7 +41,7 @@
         <div class="cards">
             <div class="card">
                 <div class="bg-image hover-overlay" mdbRipple rippleColor="light">
-                  <img class="img-3" src="../../../assets/images/image_3.jpeg" class="img-fluid"/>
+                  <img (click)="scroll('text_final')" class="img-3" src="../../../assets/images/image_3.jpeg" class="img-fluid"/>
                   <a href="#!">
                     <div class="mask" style="background-color: rgba(251, 251, 251, 0.15);"></div>
                   </a>
@@ -48,7 +50,7 @@
 
               <div class="card">
                 <div class="bg-image hover-overlay" mdbRipple rippleColor="light">
-                  <img class="img-3" src="../../../assets/images/10418872_581242005323875_3599794545099278994_n.jpg" class="img-fluid"/>
+                  <img (click)="scroll('text_final')" class="img-3" src="../../../assets/images/10418872_581242005323875_3599794545099278994_n.jpg" class="img-fluid"/>
                   <a href="#!">
     
                   </a>
