@@ -31,7 +31,7 @@ export class CountDownComponent {
           const remainingSeconds = countdownSeconds - elapsedSeconds;
           const minutes = Math.floor(remainingSeconds / 60);
           const seconds = remainingSeconds % 60;
-          return `${minutes}m ${seconds}s`;
+          return `${minutes} m | ${seconds} s `;
         }));
         this.countdown.subscribe(value => {
           if (value === '0m 0s') {

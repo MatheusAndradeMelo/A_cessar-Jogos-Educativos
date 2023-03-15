@@ -1,6 +1,13 @@
-<div class="timer">
-    <h4> O tempo está acabando!</h4>
-    <p> Você vai ficar de fora ?</p>
-    
-    <p>Tempo restante: {{ countdown | async }}</p>
-</div>
+<main>
+    <section id="countdown">
+        <div class="timer">
+            <h4> O tempo está acabando!</h4>
+            <h4> Você vai ficar de fora ?</h4>
+            
+            <h4>Tempo restante:</h4>
+            <div class="card_timer">
+                {{ countdown | async }}
+            </div>
+        </div>
+    </section>
+</main>
