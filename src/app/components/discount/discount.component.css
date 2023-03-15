@@ -121,9 +121,9 @@ img.img-fluid {
     letter-spacing: -1px;
     display: flex;
     justify-content: end;
-    align-items: center;
-    flex-direction: row;
-    gap: 10px;
+    align-items: end;
+    flex-direction: column;
+    gap: 5px;
   }
 
   .timer h4{

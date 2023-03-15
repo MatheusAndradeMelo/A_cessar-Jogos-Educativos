@@ -25,13 +25,13 @@ export class CountDownComponent {
 
     ngOnInit() {
         this.startTime = Date.now();
-        const countdownSeconds = 900;
+        const countdownSeconds = 600;
         this.countdown = timer(0, 1000).pipe(map(() => {
           const elapsedSeconds = Math.floor((Date.now() - this.startTime) / 1000);
           const remainingSeconds = countdownSeconds - elapsedSeconds;
           const minutes = Math.floor(remainingSeconds / 60);
           const seconds = remainingSeconds % 60;
-          return `${minutes} m | ${seconds} s `;
+          return `${minutes}m ${seconds}s`;
         }));
         this.countdown.subscribe(value => {
           if (value === '0m 0s') {
