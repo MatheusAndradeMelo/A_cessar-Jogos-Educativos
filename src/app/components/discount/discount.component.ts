@@ -24,7 +24,7 @@ export class DiscountComponent implements OnInit {
 
   ngOnInit() {
     this.startTime = Date.now();
-    const countdownSeconds = 600;
+    const countdownSeconds = 601;
     this.countdown = timer(0, 1000).pipe(map(() => {
       const elapsedSeconds = Math.floor((Date.now() - this.startTime) / 1000);
       const remainingSeconds = countdownSeconds - elapsedSeconds;
