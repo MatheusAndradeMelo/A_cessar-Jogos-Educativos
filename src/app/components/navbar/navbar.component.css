@@ -17,7 +17,7 @@ section{
   padding: 5px 0 !important;
   box-sizing: border-box !important;
   box-shadow: none !important;
-  background-color: var( --color_one ) !important;
+  background-color: var( --color_two ) !important;
   z-index: 999 !important;
 }
 
@@ -29,14 +29,14 @@ section{
 }
 
 :host ::ng-deep .navbar-collapse {
-  background: var( --color_one ) !important;
+  background: var( --color_two ) !important;
   width: 100% !important;
 }
 
 :host ::ng-deep .navbar.navbar-expand-lg links{
   justify-content: flex-end !important;
   padding: 0 30px 0 0;
-  background: var( --color_one ) !important;
+  background: var( --color_two ) !important;
 }
 
 :host ::ng-deep .navbar links ul {

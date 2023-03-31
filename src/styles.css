@@ -136,6 +136,21 @@ button img {
     animation: flash 1s infinite;
 }
 
+.btn_buy_green button{
+  align-items: center;
+  justify-content: center;
+  background: #3ef710;
+  border: none;
+  cursor: pointer;
+  padding: 20px; 
+  font-size: 30px ;
+  font-weight: 600;
+  color: var( --color_text_two );
+  border-radius: 55px;
+  align-items: center;
+  animation: flash 1s infinite;
+}
+
 .btn_buy button:hover {
   transform: scale(1.1);
   transition: all 0.5s;

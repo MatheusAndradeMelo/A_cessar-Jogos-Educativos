@@ -1,18 +1,6 @@
-.skew{
-	margin-top:100px;
-	background: var( --color_two );;
-	display:inline-block;
-	-ms-transform: skewY(-3deg);
-	-webkit-transform: skewY(-3deg);
-	transform: skewY(-3deg);
-}
-
-.skew>.video-content {
+.video-content {
   padding: 0px 100px 30px;
 	font: 30px/1 sans-serif;
-	-ms-transform: skewY(3deg);
-	-webkit-transform: skewY(3deg);
-	transform: skewY(3deg);
   color: var( --color_text_three );
 }
 
