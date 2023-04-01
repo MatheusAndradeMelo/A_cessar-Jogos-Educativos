@@ -1,177 +1,97 @@
-.skew{
-    width: 100%;
-	margin-top:100px;
-	background: var( --color_text_three );;
-	display:inline-block;
-    -ms-transform: skewY(-3deg);
-	-webkit-transform: skewY(-3deg);
-	transform: skewY(-3deg);
-    padding: 80px 0;
-}
-
-.skew>.content {
-	padding: 50px 5%;
-	font: 30px/1 sans-serif;
-	-ms-transform: skewY(3deg);
-	-webkit-transform: skewY(3deg);
-	transform: skewY(3deg);
-    color: var( --color_text_three );
-}
-
 .content {
     width: 100%;
+    height: 100%;
+    background: purple;
+    padding: 65px 0 80px;
     display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
     align-items: center;
-    flex-direction: column;
-    padding: 60px 10%;
+    flex-wrap: wrap;
 }
 
-.title_one {
+.mini-banner {
     width: 100%;
-    max-width: 720px;
-    padding: 40px 40px;
-    text-align: center;
-    border-radius: 8px;
-    line-height: normal;
-    box-shadow: rgba(0, 0, 0, 0.438) 0px 3px 8px;
-    background: var( --color_two );
-    color: var( --color_text_three );
-    font-size: 32px;
-    font-weight: bold;
-    animation: flipTitle var( --time_animation );
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    /* background: var( --color_text_three ); */
+}
+
+header h1{
+    color: #3ef710 !important;
 }
 
 .title {
     width: 100%;
-    max-width: 500px;
-    padding: 10px 40px;
-    text-align: center;
-    border-radius: 8px;
-    line-height: normal;
-    box-shadow: rgba(0, 0, 0, 0.438) 0px 3px 8px;
-    background: var( --color_two );
-    color: var( --color_text_three );
-    font-size: 20px;
-    animation: flipTitle var( --time_animation );
-}
-
-.sale_apostille {
     display: flex;
-    width: 100%;
-    flex-direction: column;
-    align-items: center;
-    margin-top: 30px;
-}
-
-.sale_apostille .title {
-    width: 100%;
-    max-width: 430px;
-    margin-top: 30px;
-    padding: 20px 40px;
-    text-align: center;
-    border-radius: 8px;
-    background: white;
-    box-shadow: rgba(0, 0, 0, 0.438) 0px 3px 8px;
-    color: var( --color_text_two );
-    animation: flipTitle var( --time_animation );
-}
-
-.text span {
-    font-size: 18px;
-    font-weight: bold;
-}
-
-.buy-now-text {
-    display: flex;
-    flex-direction: row;
-    margin-top: 40px;
     align-items: center;
     justify-content: center;
-    animation: flipTitle var( --time_animation );
+    font-size: 70px !important;
+    font-weight: bold !important;
+    margin-bottom: 80px;
 }
 
-.card-body{
-    color: var( --color_text_two );
-    text-align: center;
-    font-size: 20px !important;
-    font-weight: bold;
-    padding: 25px 0 20px;
-    background: var( --color_text_three );
+.content section{
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 50px;
 }
 
-.btn_buy {
-    background: var( --color_text_three );
-}
-
-.card img {
-    width: 250px;
-}
-
-img.img-fluid {
-    width: 25vw !important;
-    height: 20vw  !important;
-
-    max-width: 365px !important;
-    max-height: 300px !important;
-
-    min-width: 240px !important;
-    min-height: 192px !important;
-
-    object-fit: cover;
-    object-position: top;
-}
-
-.card {
+.card_left{
     width: max-content;
     display: flex;
-    margin-top: 60px;
-    border: var( --color_text_three ) 20px solid;
-    box-shadow: 0 0 1em rgba(0, 0, 0, 0.438);
-    animation: flipTitle var( --time_animation );
-}
-
-.cards {
-    display: flex;
-    width: 100%;
-    justify-content: space-around;
     flex-direction: row;
-    flex-wrap: wrap;
-    gap: 20px;
+    align-items: center;
+    padding: 30px;
+    gap: 50px;     
 }
 
-.text-news {
-    width: 100%;
-    max-width: 800px;
-    text-align: center;
-    margin: 100px auto 0;
-    line-height: normal;
-    animation: flipTitle var( --time_animation );
-    flex-direction: column;
-    color: rgb(37, 37, 37);
-    font-size: 25px;
+.box_text_gray h2 {
+    font-size: 28px;
     font-weight: bold;
+    text-align: center;
+    margin-bottom: 50px;
 }
 
-.buy_text {
-    margin-top: 50px;
-    background: var(--color_text_three);
-    animation: flipTitle var( --time_animation );
+.box_text_gray{
+    max-width: 280px;
+    height: 560px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 20px;
+    text-align: center;
+    font-weight: 600;
+    font-family: 'Montserrat', sans-serif !important;
+    padding: 25px;
+    background: #fff;
+    color: var( --color_text_two );
+    border-radius: 22px;
+    box-shadow: rgba(0, 0, 0, 0.438) 0px 3px 8px;
 }
 
 @media screen and (max-width: 750px) {
-    .title_one {
+    header h1 {
         display: flex;
-        align-items: center;
-        width: 300px;
-        height: 170px;
-        font-size: 18px;
+        font-size: 40px !important;
+        justify-content: center !important;
+        align-items: center !important;
     }
 
-    .sale_apostille .title {
-        display: flex;
-        align-items: center;
-        flex-direction: column;
-        width: 250px;
-        height: 165px;
+    .btn_buy {
+        margin-top: 50px
+    }
+
+    .box_text_gray,
+    .box_text_yellow{
+        max-width: max-content !important;
+        width: 90%;
+        margin: 0 auto;
     }
 }

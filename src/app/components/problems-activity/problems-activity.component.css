@@ -1,122 +1,68 @@
-.skew{
+main {
     width: 100%;
-	margin-top:100px;
-	background: var( --color_text_three );;
-	display:inline-block;
-    -ms-transform: skewY(-3deg);
-	-webkit-transform: skewY(-3deg);
-	transform: skewY(-3deg);
-    padding: 80px 0;
+    margin: 0;
+    height: 220vh;
+    background: rgba(4, 110, 209, 0.767);
 }
 
-.skew>.content {
-	padding: 50px 100px;
-	font: 30px/1 sans-serif;
-	-ms-transform: skewY(3deg);
-	-webkit-transform: skewY(3deg);
-	transform: skewY(3deg);
-    color: var( --color_text_three );
-}
-
-.content {
-    width: 100%;
-    padding: 10% 0;
-}
-
-.content section{
-    width: 100%;
+#content {
     display: flex;
-    justify-content: center;
+    width: 100%;
     flex-direction: column;
-    flex-wrap: wrap;
-    gap: 50px 0;
 }
 
-.card_text_border{
-    width: max-content;
-    flex: none;
-    background: var( --color_two );
-    color: var( --color_text_three );
-    padding: 25px 5%;
-    border-radius: 8px;
-    box-shadow: rgb(0 0 0 / 44%) 0px 3px 8px;
-    animation: flipTitle var( --time_animation );
-    margin: 0 auto;
-    font-size: 20px;
-    text-align: center;
-}
-
-.text_principal {
-    font-size: 22px;
-    font-weight: bold;
-}
-
-.card_row {
+header {
+    display: flex;
+    align-items: center;
     width: 100%;
-    display: flex;
-    align-items: center;
-    justify-content: space-evenly;
-    flex-direction: row;
-    flex-wrap: wrap;
-    gap: 35px;
-}
-
-.rotate_right{
-    transition: all .2s;
-    transform: rotate(-2deg);
-}
-.rotate_right:hover{
-    transition: all .2s;
-    transform: rotate(2deg) scale(1.1);
-}
-
-.rotate_left{
-    transition: all .2s;
-    transform: rotate(2deg);
-}
-.rotate_left:hover{
-    transition: all .2s;
-    transform: rotate(-2deg) scale(1.1);
-}
-
-.title_help {
-    display: flex;
-    flex-direction: row;
     justify-content: center;
-    align-items: center;
-    color:  var( --color_text_two );
-    margin-top: 80px;
-    font-size: 30px;
-    font-weight: bold;
-    animation: flipTitle var( --time_animation );
+    margin-top: 50px;
 }
 
-@media screen and (max-width: 750px) {
-    .skew>.content {
-        width: 100%;
-        padding: 0;
-        align-items: center;
-        justify-content: center;
-    }
+header h1 {
+    font-size: 51px;
+    color: #000 !important;
+    font-weight: bold;
+    font-family: 'Montserrat', sans-serif !important;
+}
 
-    .content section {
-        width: 100%;
-        display: flex;
-        align-items: center;
-        justify-content: center;;
-    }
+.cards_content {
+    display: flex;
+    width: 100%;
+    flex-direction: row;
+    gap: 120px;
+    padding: 110px;
+    justify-content: center;
+}
 
-    .text_principal {
-        width: 300px;
-    }
+.cards_content_two {
+    display: flex;
+    width: 100%;
+    flex-direction: row;
+    gap: 120px;
+    justify-content: center;
+}
 
-    .card_row, .card_text_border {
-        width: 300px;
-    }
+.card_project {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 480px;
+    height: 400px;
+    padding: 30px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
 
-    .title_help {
-        display: flex;
-        font-size: 30px;
-        margin-left: 40px;
-    }
+.card_project img {
+    width: 400px;
+    object-fit: cover;
+}
+
+.card_project label {
+    font-size: 40px;
+    text-align: center;
+    font-weight: bold;
+    color: #000;
 }
