@@ -7,7 +7,7 @@
 
 .footer-content {
     width: 100%;
-    background-color: var( --color_one ) !important;
+    background-color: var( --color_two ) !important;
     display: flex;
     align-items: center;
     justify-content: center;

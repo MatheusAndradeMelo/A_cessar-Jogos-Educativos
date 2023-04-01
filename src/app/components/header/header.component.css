@@ -44,7 +44,7 @@
 }
 
 .text-one {
-  font-size: 14.3px;
+  font-size: 16.3px;
   max-width: 40%;
   margin-top: 40px;
   margin-bottom: 5%;
@@ -129,9 +129,9 @@
 
 .second_text_video {
   font-size: 20px;
-  color: #000;
+  color: #fff;
   text-align: center;
-  font-family: 'Lato', sans-serif !important;
+  font-family: 'Montserrat', sans-serif !important;
   font-weight: 600;
 }
 
@@ -295,8 +295,9 @@ button img {
   }
   
   .text-one {
-    font-size: 14px;
+    font-size: 16px;
     display: flex;
+    text-align: center;
     padding: 5px 20px 20px;
     justify-content: center;
     align-items: flex-start;
@@ -318,7 +319,6 @@ button img {
     height: 120px;
     padding: 20px;
     margin-bottom: 40px;
-    margin-left: 60px !important;
     color: #000 !important;
     animation: flipTitle var(--time_animation );
     background-color: var(--color_two);
@@ -347,7 +347,7 @@ button img {
 .btn_buy_green {
   margin-bottom: 90px;
   justify-content: flex-start !important;
-  margin-left: 25%;
+  margin-left: 20%;
   align-items: center;
 }
 

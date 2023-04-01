@@ -1,7 +1,7 @@
 .content {
     width: 100%;
     padding: 8%;
-    background: var(--color_text_three);
+    background: purple;
 }
 
 section {
@@ -17,7 +17,7 @@ section {
     align-items: center;
     flex-direction: column;
     text-align: center;
-    color: #000;
+    color: #fff;
 }
 
 .text span {
@@ -104,5 +104,24 @@ section {
 
     .text span {
         font-size: 18px;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .buy-now button {
+        width: 160px;
+        /* height: 40px; */
+        background: var(--color_two );
+        border: none;
+        cursor: pointer;
+        margin-bottom: 40px;
+        box-shadow: rgba(0, 0, 0, 0.438) 0px 3px 8px;
+        color: #fff;
+        border-radius: 15px;
+        align-items: center;
+    }
+
+    button span {
+        font-size: 14px;
     }
 }

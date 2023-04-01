@@ -1,7 +1,7 @@
 .content {
     width: 100%;
     padding: 8% 0;
-    background: var( --color_two );
+    background-image: url("../../../assets/images/fundocrianças.png");
     width: 100%;
     flex-direction: column;
     align-items: center;
@@ -26,30 +26,34 @@
     justify-content: center;
     align-items: center;
     text-align: center;
-    color: #fff;
+    color: #000;
     border-radius: 8px;
     font-size: 40px;
     font-weight: bold;
 }
 
+.image_and_text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
 .text-one {
     width: 100%;
-    max-width: 560px;
-    height: 350px;
-    max-height: 350px;
+    max-width: 860px;
+    height: 365px;
+    max-height: 360px;
     font-size: 25px;
     font-weight: bold;
-    margin-top: 50px;
+    margin-left: 70px;
+    margin-top: 190px;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     text-align: center;
     padding: 30px 10px;
-    background: #fff;
     border-radius: 8px;
-    box-shadow: rgba(0, 0, 0, 0.438) 0px 3px 8px;
-    margin-bottom: 50px;
 }
 
 .text-two {
@@ -73,70 +77,6 @@
     font-size: 40px;
     font-weight: bold;
 }
-
-.sale-price {
-    width: 300px;
-    height: 255px;
-    margin: 0 auto;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    flex-direction: column;
-    background: rgb(239, 230, 5);
-    border-radius: 8px;
-    box-shadow: rgba(0, 0, 0, 0.438) 0px 3px 8px;
-}
-
-.first-offer {
-    padding-top: 30px;
-    color: #000;
-}
-
-.first-offer span {
-    font-size: 30px;
-    font-weight: bold;
-}
-
-.first-offer p {
-    margin-left: 25px;
-    font-weight: bold;
-}
-
-.second-offer {
-    color: #000;
-}
-
-.second-offer span {
-    font-size: 30px;
-    font-weight: bold;
-}
-
-.second-offer p {
-    font-weight: bold;
-}
-
-.buy-now button{
-    width: 140px;
-    height: 40px;
-    background: var( --color_two );
-    border: none;
-    cursor: pointer;
-    margin-bottom: 40px;
-    box-shadow: rgba(0, 0, 0, 0.438) 0px 3px 8px;
-    color: #fff;
-    border-radius: 15px;
-    align-items: center;
-    text-align: center;
-}
-
-.buy-now button:hover {
-    background-color: rgb(11, 94, 91);
-    color: #fff;
-    box-shadow: 0 0 1em rgba(0, 0, 0, 0.438);
-    transform: scale(1.1);
-    transition: all 0.5s;
-  }
 
   @media screen and (max-width: 850px) {
     .title {
@@ -172,5 +112,33 @@
     .sale-price {
         display: flex;
         width: 300px;
+    }
+  }
+
+  @media screen and (max-width: 500px) {
+    .texts {
+        width: 100%;
+    }
+
+    .content {
+        height: 90vh;
+    }
+
+    .text-one {
+        width: 100%;
+        max-width: 860px;
+        height: 365px;
+        max-height: 360px;
+        font-size: 20px;
+        font-weight: bold;
+        margin-left: 0px !important;
+        margin-top: 0px !important;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 30px 10px;
+        border-radius: 8px;
     }
   }

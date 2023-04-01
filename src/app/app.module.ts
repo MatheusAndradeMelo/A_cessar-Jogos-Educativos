@@ -20,6 +20,7 @@ import { SurprisesComponent } from './components/surprises/surprises.component';
 import { SuportComponent } from './components/suport/suport.component';
 import { DiscountComponent } from './components/discount/discount.component';
 import { CountDownComponent } from './components/countdown/countdown.component';
+import { BuyComponent } from './components/buy/buy.component';
 
 @NgModule({
   declarations: [
@@ -38,6 +39,7 @@ import { CountDownComponent } from './components/countdown/countdown.component';
     SuportComponent,
     DiscountComponent,
     CountDownComponent,
+    BuyComponent
   ],
   imports: [
     BrowserModule,
